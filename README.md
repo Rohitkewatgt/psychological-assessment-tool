@@ -50,8 +50,8 @@ This project explores the application of web development and basic assessment lo
 
 **Rohit Kewat**
 
-- GitHub: Rohitkewatgt
-- LinkedIn: Rohit Kewat
+- GitHub: Rohitkewatgt(https://github.com/Rohitkewatgt)
+- LinkedIn: Rohit Kewat(https://www.linkedin.com/in/rohit-kewat-731395340?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 ---
 
